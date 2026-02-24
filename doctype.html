@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Guiders Science Classes</title>
+
+<style>
+
+/* Animated Background */
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1c1c1c);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    color:white;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Header Section */
+header{
+    text-align:center;
+    padding:60px 20px;
+    background: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d') no-repeat center;
+    background-size:cover;
+    position:relative;
+}
+
+header::after{
+    content:'';
+    position:absolute;
+    top:0;left:0;
+    width:100%;height:100%;
+    background:rgba(0,0,0,0.6);
+}
+
+header h1, header p, header img{
+    position:relative;
+    z-index:2;
+}
+
+header img{
+    width:100px;
+    margin-bottom:15px;
+}
+
+header h1{
+    font-size:28px;
+    letter-spacing:1px;
+}
+
+header p{
+    color:#ddd;
+}
+
+/* Container */
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+}
+
+/* Glass Card */
+.card{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding:30px;
+    margin-bottom:40px;
+    border-radius:20px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    border-bottom:2px solid rgba(255,255,255,0.3);
+    padding-bottom:10px;
+    margin-bottom:20px;
+}
+
+/* Topic */
+.topic{
+    margin-bottom:25px;
+}
+
+.topic h3{
+    margin-bottom:10px;
+}
+
+/* Creative Buttons */
+.links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.links a{
+    position:relative;
+    padding:10px 18px;
+    text-decoration:none;
+    color:white;
+    border-radius:30px;
+    background: linear-gradient(45deg,#00c6ff,#0072ff);
+    overflow:hidden;
+    transition:0.4s;
+    font-size:14px;
+}
+
+.links a:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 15px #00c6ff;
+}
+
+/* Ripple effect */
+.links a::before{
+    content:'';
+    position:absolute;
+    width:0;
+    height:0;
+    border-radius:50%;
+    background:rgba(255,255,255,0.4);
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    transition:0.6s;
+}
+
+.links a:hover::before{
+    width:200%;
+    height:200%;
+    opacity:0;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    color:#aaa;
+}
+
+@media(max-width:600px){
+    .links{
+        flex-direction:column;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="logo.png" alt="Logo">
+<h1>ප්‍රතිඵලයට වගකියන විද්‍යාව පන්තිය</h1>
+<p>ගීතාන් දේවින්ද සර්</p>
+</header>
+
+<div class="container">
+
+<!-- Grade 10 -->
+<div class="card">
+<h2>🔟 Grade 10 | විද්‍යාව</h2>
+
+<div class="topic">
+<h3>ජීවයේ රසායනික පදනම</h3>
+<div class="links">
+<a href="https://youtube.com/live/mZqvm2wkJDE?feature=share" target="_blank">1</a>
+<a href="https://youtube.com/live/-2QP_Y04bYA?feature=share" target="_blank">2</a>
+<a href="https://youtube.com/live/nfwTmUX-CUw?feature=share" target="_blank">3</a>
+<a href="https://youtube.com/live/yrbr6ZxNG4g?feature=share" target="_blank">4</a>
+<a href="https://youtu.be/zrgSIB-g4kI" target="_blank">5</a>
+</div>
+</div>
+
+<div class="topic">
+<h3>සරල රේඛීය චලිතය</h3>
+<div class="links">
+<a href="https://youtube.com/live/TmIPZPwOBpI?feature=share" target="_blank">1</a>
+<a href="https://youtube.com/live/eNchA_WsVco?feature=share" target="_blank">2</a>
+<a href="https://youtube.com/live/abJTm2ROrrM?feature=share" target="_blank">3</a>
+<a href="https://youtube.com/live/HcBnUIqjxeY?feature=share" target="_blank">4</a>
+<a href="https://youtube.com/live/5fLv25z2hwM?feature=share" target="_blank">5</a>
+<a href="https://youtube.com/live/EUtc4TKxv8k?feature=share" target="_blank">6</a>
+</div>
+</div>
+
+<div class="topic">
+<h3>පදාර්ථයේ ව්‍යුහය</h3>
+<div class="links">
+<a href="https://youtube.com/live/9E6z-3WbJKo?feature=share" target="_blank">1</a>
+<a href="https://youtube.com/live/Q9G6l5RswwA?feature=share" target="_blank">2</a>
+<a href="https://youtube.com/live/AC_HmFek8Qk?feature=share" target="_blank">3</a>
+<a href="https://youtube.com/live/JgLZBsLOmNI?feature=share" target="_blank">4</a>
+<a href="https://youtube.com/live/hkF-KYyoZsI?feature=share" target="_blank">5</a>
+<a href="https://youtube.com/live/fwJCYLeeHw0?feature=share" target="_blank">6</a>
+<a href="https://youtu.be/2mZD8vULFi0" target="_blank">7</a>
+<a href="https://youtu.be/YgQUmhmbOE0" target="_blank">8</a>
+</div>
+</div>
+
+<div class="topic">
+<h3>T&Q පන්තිය</h3>
+<div class="links">
+<a href="https://youtu.be/PCWbxJXn0Is" target="_blank">1</a>
+<a href="https://youtu.be/t4FeExFylDw" target="_blank">2</a>
+</div>
+</div>
+
+</div>
+
+<!-- Grade 11 -->
+<div class="card">
+<h2>1️⃣1️⃣ Grade 11 | විද්‍යාව</h2>
+
+<div class="topic">
+<h3>ජීවී පටක</h3>
+<div class="links">
+<a href="https://youtube.com/live/T3phArGkKK4?feature=share" target="_blank">1</a>
+<a href="https://youtu.be/ICK4tr9SWH8" target="_blank">2</a>
+<a href="https://youtube.com/live/iO6deJy6tdE?feature=share" target="_blank">3</a>
+<a href="https://youtube.com/live/L8AvGIF11E4?feature=share" target="_blank">4</a>
+<a href="https://youtube.com/live/weiNJDB_SXg?feature=share" target="_blank">5</a>
+<a href="https://youtube.com/live/6XbiVLl_76w?feature=share" target="_blank">6</a>
+<a href="https://youtube.com/live/bfPMdSbhjW4?feature=share" target="_blank">7</a>
+</div>
+</div>
+
+<div class="topic">
+<h3>ප්‍රභාසංස්ලේෂණය</h3>
+<div class="links">
+<a href="https://youtube.com/live/jRrkw3wUANY?feature=share" target="_blank">1</a>
+<a href="https://youtube.com/live/5a_EfYb0I7g?feature=share" target="_blank">2</a>
+<a href="https://youtube.com/live/bfPMdSbhjW4?feature=share" target="_blank">3</a>
+</div>
+</div>
+
+<div class="topic">
+<h3>මිශ්‍රණ</h3>
+<div class="links">
+<a href="https://youtube.com/live/mxSAv2I6stU?feature=share" target="_blank">1</a>
+<a href="https://youtube.com/live/bfPMdSbhjW4?feature=share" target="_blank">2</a>
+<a href="https://youtu.be/9mCebHbsosA" target="_blank">3</a>
+<a href="https://youtu.be/BGbCR3-Vuwg" target="_blank">4</a>
+<a href="https://youtu.be/_94cRaZ76hk" target="_blank">5</a>
+<a href="https://youtu.be/Z9gNYNWcNtc" target="_blank">6</a>
+<a href="https://youtu.be/Mata7KEkEN8" target="_blank">7</a>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 My Guiders Science Classes | Designed by Senuth
+</footer>
+
+</body>
+</html>
